@@ -35,7 +35,7 @@ function ProjectCard({
       transition={{ duration: 0.75, delay }}
       className={`relative overflow-hidden group ${className}`}
     >
-      <Link href={`/projeler/${project.slug?.current ?? ""}`} className="block w-full h-full">
+      <Link prefetch={false} href={`/projeler/${project.slug?.current ?? ""}`} className="block w-full h-full">
 
         {/* ── Full-bleed image ─────────────────────────────── */}
         <div className="absolute inset-0 bg-white/[0.03]">
@@ -162,6 +162,7 @@ export function ProjectsSection({ data }: ProjectsSectionProps) {
               className="flex justify-center mt-12 md:mt-16"
             >
               <Link
+                prefetch={false}
                 href="/projeler"
                 className="group inline-flex items-center gap-0 border border-white/30 rounded-full overflow-hidden text-[11px] uppercase tracking-[0.15em] hover:bg-white transition-colors duration-300"
               >

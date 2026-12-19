@@ -131,6 +131,7 @@ export default async function ServiceDetailPage({ params }: Props) {
                   Projenizi Birlikte Değerlendirelim
                 </h3>
                 <Link
+                  prefetch={false}
                   href="/iletisim"
                   className="group inline-flex items-center gap-3 bg-[var(--color-black)] text-white px-8 py-4 text-[11px] uppercase tracking-[0.2em] hover:bg-[var(--color-accent-dark)] transition-colors duration-300"
                 >
@@ -155,6 +156,7 @@ export default async function ServiceDetailPage({ params }: Props) {
                     {otherServices.map((s: any) => (
                       <li key={s.slug?.current}>
                         <Link
+                          prefetch={false}
                           href={`/hizmetler/${s.slug?.current}`}
                           className="group flex items-center justify-between py-3.5 hover:text-[var(--color-accent-dark)] transition-colors duration-200"
                         >
@@ -179,6 +181,7 @@ export default async function ServiceDetailPage({ params }: Props) {
                     Hızlı İletişim
                   </p>
                   <Link
+                    prefetch={false}
                     href="/iletisim"
                     className="group flex items-center justify-between w-full border border-[var(--color-border)] px-5 py-3.5 text-[11px] uppercase tracking-[0.15em] text-[var(--color-dark)] hover:border-[var(--color-accent-dark)] hover:text-[var(--color-accent-dark)] transition-colors duration-300"
                   >

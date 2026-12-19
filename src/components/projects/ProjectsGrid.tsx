@@ -76,6 +76,7 @@ export function ProjectsGrid({ projects }: ProjectsGridProps) {
 
             return (
               <Link
+                prefetch={false}
                 key={project.slug?.current}
                 href={`/projeler/${project.slug?.current}`}
                 className="group relative block overflow-hidden bg-[var(--color-surface)]"

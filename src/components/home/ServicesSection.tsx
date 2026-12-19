@@ -152,6 +152,7 @@ export function ServicesSection({ data }: ServicesSectionProps) {
             <div className="lg:col-span-6 lg:col-start-7 flex flex-col justify-center">
               {activeServices.map((service: any, i: number) => (
                 <Link
+                  prefetch={false}
                   key={service._id}
                   href={`/hizmetler/${service.slug?.current ?? ""}`}
                   className="group block border-b border-white/[0.07] py-7 first:border-t first:border-white/[0.07] transition-all duration-300 hover:pl-2"
@@ -196,6 +197,7 @@ export function ServicesSection({ data }: ServicesSectionProps) {
           className="mt-14 md:mt-16 flex justify-center lg:justify-end"
         >
           <Link
+            prefetch={false}
             href="/hizmetler"
             className="group inline-flex items-center gap-3 px-10 py-4 border border-white/20 text-white text-[11px] uppercase tracking-[0.2em] hover:bg-white hover:text-[var(--color-black)] transition-all duration-400"
           >

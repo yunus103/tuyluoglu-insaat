@@ -96,6 +96,7 @@ export default async function BlogListPage() {
 function FeaturedPostCard({ post }: { post: any }) {
   return (
     <Link
+      prefetch={false}
       href={`/${post.slug?.current}`}
       className="group grid grid-cols-1 lg:grid-cols-2 gap-0 border border-[var(--color-border)] hover:border-[var(--color-accent)] transition-colors duration-300"
     >

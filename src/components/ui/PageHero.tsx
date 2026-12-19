@@ -69,7 +69,7 @@ export function PageHero({ eyebrow, title, subtitle, decorativeText, breadcrumbI
           <nav aria-label="Breadcrumb" className="mb-5">
             <ol className="flex items-center gap-1.5 flex-wrap">
               <li>
-                <Link href="/" className="text-white/35 hover:text-white/60 text-[10px] uppercase tracking-[0.15em] transition-colors">
+                <Link prefetch={false} href="/" className="text-white/35 hover:text-white/60 text-[10px] uppercase tracking-[0.15em] transition-colors">
                   Ana Sayfa
                 </Link>
               </li>
@@ -77,7 +77,7 @@ export function PageHero({ eyebrow, title, subtitle, decorativeText, breadcrumbI
                 <li key={i} className="flex items-center gap-1.5">
                   <span className="text-white/20 text-[10px]">/</span>
                   {crumb.href && !crumb.active ? (
-                    <Link href={crumb.href} className="text-white/35 hover:text-white/60 text-[10px] uppercase tracking-[0.15em] transition-colors">
+                    <Link prefetch={false} href={crumb.href} className="text-white/35 hover:text-white/60 text-[10px] uppercase tracking-[0.15em] transition-colors">
                       {crumb.label}
                     </Link>
                   ) : (

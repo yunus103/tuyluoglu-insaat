@@ -37,7 +37,7 @@ export function Footer({ settings, navigation }: { settings: any; navigation: an
 
           {/* Brand column */}
           <div className="md:col-span-4 space-y-6">
-            <Link href="/" aria-label="Ana Sayfa">
+            <Link prefetch={false} href="/" aria-label="Ana Sayfa">
               <div className="relative h-10 w-40">
                 <Image
                   src="/images/logo/tuyluoglu-logo.png"
@@ -85,6 +85,7 @@ export function Footer({ settings, navigation }: { settings: any; navigation: an
                 {footerLinks.map((item, i) => (
                   <li key={i}>
                     <Link
+                      prefetch={false}
                       href={item.href || "#"}
                       target={item.openInNewTab ? "_blank" : undefined}
                       rel={item.openInNewTab ? "noopener noreferrer" : undefined}

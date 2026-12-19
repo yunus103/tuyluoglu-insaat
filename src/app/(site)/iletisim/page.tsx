@@ -124,6 +124,7 @@ export default async function ContactPage() {
                       const Icon = PLATFORM_ICONS[s.platform?.toLowerCase()] || RiInstagramLine;
                       return (
                         <Link
+                          prefetch={false}
                           key={i}
                           href={s.url}
                           target="_blank"
@@ -190,7 +191,7 @@ function ContactCard({
   );
 
   if (href) {
-    return <Link href={href}>{content}</Link>;
+    return <Link prefetch={false} href={href}>{content}</Link>;
   }
   return <div>{content}</div>;
 }

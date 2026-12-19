@@ -17,7 +17,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
       {isDraft && (
         <div className="fixed top-0 left-0 right-0 z-50 bg-yellow-400 text-yellow-900 text-center text-sm py-2 font-medium">
           Önizleme modu aktif.{" "}
-          <Link href="/api/draft/disable" className="underline font-bold">
+          <Link prefetch={false} href="/api/draft/disable" className="underline font-bold">
             Çıkmak için tıkla
           </Link>
         </div>

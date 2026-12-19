@@ -86,6 +86,7 @@ export function BlogFilterClient({ posts, categories }: BlogFilterClientProps) {
 function BlogPostCard({ post }: { post: any }) {
   return (
     <Link
+      prefetch={false}
       href={`/${post.slug?.current}`}
       className="group block"
     >

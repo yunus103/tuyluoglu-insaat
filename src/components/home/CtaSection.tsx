@@ -127,6 +127,7 @@ export function CtaSection({ data }: CtaSectionProps) {
             transition={{ duration: 0.7, delay: 0.35 }}
           >
             <Link
+              prefetch={false}
               href="/iletisim"
               className="group inline-flex items-center gap-3 px-10 py-4 border border-white/25 text-white text-[11px] uppercase tracking-[0.2em] hover:border-[var(--color-accent)] hover:text-[var(--color-accent)] transition-all duration-400"
             >

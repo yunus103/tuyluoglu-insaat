@@ -97,6 +97,7 @@ export default async function BlogPostPage({ params }: Props) {
             <div className="flex items-center gap-3 mb-4">
               {post.category && (
                 <Link
+                  prefetch={false}
                   href={`/blog?category=${post.category.slug?.current}`}
                   className="text-[9px] uppercase tracking-[0.2em] px-3 py-1 bg-[var(--color-accent-light)] text-[var(--color-accent-dark)] hover:bg-[var(--color-accent)] hover:text-white transition-colors"
                 >
@@ -125,6 +126,7 @@ export default async function BlogPostPage({ params }: Props) {
           {!post.mainImage && (
             <>
               <Link
+                prefetch={false}
                 href="/blog"
                 className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.15em] text-[var(--color-muted)] hover:text-[var(--color-accent-dark)] transition-colors mb-10"
               >
@@ -186,6 +188,7 @@ export default async function BlogPostPage({ params }: Props) {
                   Uzman ekibimizle hemen iletişime geçin, fikirlerinizi hayata geçirelim.
                 </p>
                 <Link
+                  prefetch={false}
                   href="/iletisim"
                   className="group inline-flex items-center gap-2 text-[10px] uppercase tracking-[0.15em] text-[var(--color-accent)] hover:text-white border-b border-[var(--color-accent)] hover:border-white pb-1 transition-all duration-300 relative z-10"
                 >
@@ -206,6 +209,7 @@ export default async function BlogPostPage({ params }: Props) {
                   <div className="space-y-5">
                     {latestProjects.map((proj: any) => (
                       <Link
+                        prefetch={false}
                         key={proj._id}
                         href={`/projeler/${proj.slug?.current}`}
                         className="group flex gap-4 items-center"
@@ -256,6 +260,7 @@ export default async function BlogPostPage({ params }: Props) {
                     {sortedServices.map((srv: any) => (
                       <li key={srv._id}>
                         <Link
+                          prefetch={false}
                           href={`/hizmetler/${srv.slug?.current}`}
                           className="group flex items-center justify-between py-3 hover:text-[var(--color-accent-dark)] transition-colors duration-200"
                         >
@@ -290,6 +295,7 @@ export default async function BlogPostPage({ params }: Props) {
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
               {relatedPosts.map((rPost: any) => (
                 <Link
+                  prefetch={false}
                   key={rPost.slug.current}
                   href={`/${rPost.slug.current}`}
                   className="group block"

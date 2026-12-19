@@ -99,6 +99,7 @@ export function AboutSection({ data }: AboutSectionProps) {
               transition={{ duration: 0.6, delay: 0.5 }}
             >
               <Link
+                prefetch={false}
                 href="/hakkimizda"
                 className="group inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.15em] text-[var(--color-dark)] border-b border-[var(--color-border)] pb-1 hover:border-[var(--color-accent-dark)] hover:text-[var(--color-accent-dark)] transition-colors duration-300"
               >

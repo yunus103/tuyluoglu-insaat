@@ -122,6 +122,7 @@ export default async function AboutPage() {
               </div>
 
               <Link
+                prefetch={false}
                 href="/projeler"
                 className="group inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.15em] text-[var(--color-dark)] border-b border-[var(--color-border)] pb-1 hover:border-[var(--color-accent-dark)] hover:text-[var(--color-accent-dark)] transition-colors duration-300 self-start"
               >
@@ -194,6 +195,7 @@ export default async function AboutPage() {
               <h2 className="font-heading text-[var(--color-black)]">Ekibimiz</h2>
             </div>
             <Link
+              prefetch={false}
               href="/iletisim"
               className="group hidden sm:inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.15em] text-[var(--color-dark)] border-b border-[var(--color-border)] pb-1 hover:border-[var(--color-accent-dark)] hover:text-[var(--color-accent-dark)] transition-colors duration-300 shrink-0"
             >
@@ -288,6 +290,7 @@ export default async function AboutPage() {
             <h3 className="font-heading text-white text-3xl md:text-4xl">Projenizi Konuşalım</h3>
           </div>
           <Link
+            prefetch={false}
             href="/iletisim"
             className="shrink-0 inline-flex items-center gap-3 border border-white/30 text-white px-8 py-4 text-[11px] uppercase tracking-[0.2em] hover:bg-white hover:text-[var(--color-accent-darker)] transition-all duration-300"
           >

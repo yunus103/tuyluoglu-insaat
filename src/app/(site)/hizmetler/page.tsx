@@ -106,6 +106,7 @@ export default async function ServicesListPage() {
             </h3>
           </div>
           <Link
+            prefetch={false}
             href={pageData?.ctaLink || "/iletisim"}
             className="shrink-0 inline-flex items-center gap-3 border border-white/30 text-white px-8 py-4 text-[11px] uppercase tracking-[0.2em] hover:bg-white hover:text-[var(--color-black)] transition-all duration-300"
           >
@@ -124,6 +125,7 @@ function ServiceGrid({ services }: { services: any[] }) {
       {services.map((service: any) => {
         return (
           <Link
+            prefetch={false}
             key={service.slug?.current}
             href={`/hizmetler/${service.slug?.current}`}
             className="group relative overflow-hidden bg-[var(--color-surface)] block"

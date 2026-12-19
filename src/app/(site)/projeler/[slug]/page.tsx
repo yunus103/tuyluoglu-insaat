@@ -108,7 +108,7 @@ export default async function ProjectDetailPage({ params }: Props) {
         {/* Breadcrumb */}
         <div className="absolute top-8 left-0 right-0 z-20 site-container">
           <nav className="flex items-center gap-2 text-[10px] uppercase tracking-[0.2em] text-white/40">
-            <Link href="/projeler" className="hover:text-white transition-colors">Projeler</Link>
+            <Link prefetch={false} href="/projeler" className="hover:text-white transition-colors">Projeler</Link>
             <span>/</span>
             <span className="text-white/70">{project.title}</span>
           </nav>
@@ -158,6 +158,7 @@ export default async function ProjectDetailPage({ params }: Props) {
 
           {/* Geri bağlantısı */}
           <Link
+            prefetch={false}
             href="/projeler"
             className="group inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.15em] text-[var(--color-muted)] hover:text-[var(--color-accent-dark)] transition-colors duration-300 mb-12"
           >
@@ -226,6 +227,7 @@ export default async function ProjectDetailPage({ params }: Props) {
 
                 <div className="mt-8 pt-6 border-t border-[var(--color-border)]">
                   <Link
+                    prefetch={false}
                     href="/iletisim"
                     className="group flex items-center justify-between w-full bg-[var(--color-black)] text-white px-6 py-4 text-[11px] uppercase tracking-[0.2em] hover:bg-[var(--color-accent-dark)] transition-colors duration-300"
                   >
@@ -268,6 +270,7 @@ export default async function ProjectDetailPage({ params }: Props) {
                 <h2 className="font-heading text-[var(--color-black)]">Diğer Projeler</h2>
               </div>
               <Link
+                prefetch={false}
                 href="/projeler"
                 className="group hidden sm:inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.15em] text-[var(--color-dark)] border-b border-[var(--color-border)] pb-1 hover:border-[var(--color-accent-dark)] hover:text-[var(--color-accent-dark)] transition-colors duration-300 shrink-0"
               >
@@ -280,6 +283,7 @@ export default async function ProjectDetailPage({ params }: Props) {
               {relatedProjects.map((rp: any) => {
                 return (
                   <Link
+                    prefetch={false}
                     key={rp.slug?.current}
                     href={`/projeler/${rp.slug?.current}`}
                     className="group relative block overflow-hidden"

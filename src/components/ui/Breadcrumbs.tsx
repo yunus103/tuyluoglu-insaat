@@ -37,6 +37,7 @@ export function Breadcrumbs({ items, className = "" }: { items?: BreadcrumbItem[
       <ol className="flex items-center gap-2 flex-wrap">
         <li>
           <Link 
+            prefetch={false}
             href="/" 
             className="flex items-center hover:text-primary transition-colors gap-1"
             title="Ana Sayfa"
@@ -55,6 +56,7 @@ export function Breadcrumbs({ items, className = "" }: { items?: BreadcrumbItem[
               </span>
             ) : (
               <Link
+                prefetch={false}
                 href={crumb.href}
                 className="hover:text-primary transition-colors truncate max-w-[150px]"
               >
