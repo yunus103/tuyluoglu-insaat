@@ -128,6 +128,7 @@ export function HeroSection({ data }: HeroSectionProps) {
           style={{ opacity: 0 }}
         >
           <Link
+            prefetch={false}
             href={ctaLink}
             className="inline-block px-10 py-3.5 border border-white text-white text-[11px] tracking-[0.2em] uppercase font-body transition-all duration-300 hover:bg-white hover:text-[var(--color-black)]"
           >

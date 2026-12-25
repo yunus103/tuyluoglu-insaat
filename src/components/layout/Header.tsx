@@ -91,7 +91,7 @@ export function Header({ settings, navigation }: { settings: any; navigation: an
             </nav>
 
             {/* ── Logo (centered) ──────────────────────────────── */}
-            <Link href="/" className="flex-shrink-0 md:mx-6 lg:mx-10" aria-label="Ana Sayfa">
+            <Link prefetch={false} href="/" className="flex-shrink-0 md:mx-6 lg:mx-10" aria-label="Ana Sayfa">
               <div className="relative h-10 w-36 md:h-16 md:w-64 lg:h-16 lg:w-72">
                 <Image
                   src={logoSrc}
@@ -181,6 +181,7 @@ export function Header({ settings, navigation }: { settings: any; navigation: an
                     return (
                       <div key={i} className="w-full max-w-xs mt-6">
                         <Link
+                          prefetch={false}
                           href={href}
                           className="block w-full text-center py-4 px-6 border border-[var(--color-accent)] text-[var(--color-accent)] font-body text-sm uppercase tracking-widest hover:bg-[var(--color-accent)] hover:text-white transition-all duration-300"
                         >
@@ -193,6 +194,7 @@ export function Header({ settings, navigation }: { settings: any; navigation: an
                   return (
                     <div key={i} className="w-full">
                       <Link
+                        prefetch={false}
                         href={href}
                         target={item.openInNewTab ? "_blank" : undefined}
                         className={cn(
@@ -208,6 +210,7 @@ export function Header({ settings, navigation }: { settings: any; navigation: an
                         <div className="flex flex-col items-center gap-1 pb-2">
                           {item.subLinks.map((sub, j) => (
                             <Link
+                              prefetch={false}
                               key={j}
                               href={resolveHref(sub)}
                               className="text-sm text-white/35 hover:text-white/60 transition-colors py-1"
@@ -286,6 +289,7 @@ function DesktopNavItem({
   if (!item.subLinks || item.subLinks.length === 0) {
     return (
       <Link
+        prefetch={false}
         href={resolveHref(item)}
         target={item.openInNewTab ? "_blank" : undefined}
         rel={item.openInNewTab ? "noopener noreferrer" : undefined}
@@ -303,6 +307,7 @@ function DesktopNavItem({
       onMouseLeave={() => setIsOpen(false)}
     >
       <Link
+        prefetch={false}
         href={resolveHref(item)}
         className={cn(baseLinkCls, "flex items-center gap-1")}
       >
@@ -326,6 +331,7 @@ function DesktopNavItem({
                 const subActive = pathname === resolveHref(sub);
                 return (
                   <Link
+                    prefetch={false}
                     key={j}
                     href={resolveHref(sub)}
                     target={sub.openInNewTab ? "_blank" : undefined}
